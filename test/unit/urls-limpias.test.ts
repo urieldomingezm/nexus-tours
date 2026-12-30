@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 // @ts-expect-error plugin .mjs sin tipos
 import { limpiarEnlaces } from '../../site/plugin-docs.mjs'
 
-const SITIO = 'https://urieldomingezm.github.io/nexus-tours'
+const SITIO = 'https://tours.nexusdev.tech'
 
 describe('limpiarEnlaces', () => {
   it('quita .html de los enlaces relativos y conserva el ancla', () => {

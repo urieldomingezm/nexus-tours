@@ -706,7 +706,7 @@ Las alternativas también se prueban (`test/e2e/compatibilidad.spec.mjs` quita e
 
 ## 8. Demos
 
-- **Sitio de documentación** (`site/`): portada con un tour real sobre la propia página, esta guía, la **Demo** (modal, modo práctica, temas, fuentes, flecha, RTL, checklist y constructor, en español e inglés) y la referencia de la API generada con TypeDoc. Se publica en GitHub Pages con `.github/workflows/docs.yml`: <https://urieldomingezm.github.io/nexus-tours/>.
+- **Sitio de documentación** (`site/`): portada con un tour real sobre la propia página, esta guía, la **Demo** (modal, modo práctica, temas, fuentes, flecha, RTL, checklist y constructor, en español e inglés) y la referencia de la API generada con TypeDoc. Se publica en GitHub Pages con `.github/workflows/docs.yml`: <https://tours.nexusdev.tech/>.
   ```bash
   npm run dev          # luego abre http://localhost:5173/site/demo.html (la portada y la guía necesitan build:site)
   npm run build        # los tamaños del sitio se miden sobre dist/

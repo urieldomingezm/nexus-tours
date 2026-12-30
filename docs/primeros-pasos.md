@@ -8,7 +8,7 @@ Cinco minutos: instalar, lanzar tu primer tour, hacer que espere a un modal y, s
 npm i nexus-tours
 ```
 
-Sin bundler (WordPress, HTML estático, PHP), con un `<script>` desde un CDN, también sirve: ver la [guía](https://urieldomingezm.github.io/nexus-tours/guia.html#1-instalación).
+Sin bundler (WordPress, HTML estático, PHP), con un `<script>` desde un CDN, también sirve: ver la [guía](https://tours.nexusdev.tech/guia.html#1-instalación).
 
 ## 2. Tu primer tour
 
@@ -81,11 +81,11 @@ Se activa una píldora «Modo práctica» para que se note. Para que ni siquiera
 
 | Si necesitas…                         | Ve a                                                                                                                     |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Modales y contenido animado           | [Guía 4.1](https://urieldomingezm.github.io/nexus-tours/guia.html#41-modales-y-contenido-animado)                        |
-| Temas, fuentes y tu propio CSS        | [Guía 4.2](https://urieldomingezm.github.io/nexus-tours/guia.html#42-apariencia-tu-fuente-tu-css-temas)                  |
-| Recordar el avance entre visitas      | [Guía 4.6](https://urieldomingezm.github.io/nexus-tours/guia.html#46-recordar-el-progreso)                               |
-| Una lista de primeros pasos           | [Guía 4.10](https://urieldomingezm.github.io/nexus-tours/guia.html#410-checklist-de-primeros-pasos)                      |
-| Vue o React                           | [Guía 4.12](https://urieldomingezm.github.io/nexus-tours/guia.html#412-vue-y-react)                                      |
-| Bootstrap, Tailwind y otros           | [Guía 4.16](https://urieldomingezm.github.io/nexus-tours/guia.html#416-bootstrap-tailwind-y-otros-frameworks)            |
-| Ver todo funcionando                  | [Demo](https://urieldomingezm.github.io/nexus-tours/demo.html) y [Pruebas](https://urieldomingezm.github.io/nexus-tours/pruebas.html) |
-| Cada opción y método                  | [API](https://urieldomingezm.github.io/nexus-tours/api/index.html)                                                       |
+| Modales y contenido animado           | [Guía 4.1](https://tours.nexusdev.tech/guia.html#41-modales-y-contenido-animado)                        |
+| Temas, fuentes y tu propio CSS        | [Guía 4.2](https://tours.nexusdev.tech/guia.html#42-apariencia-tu-fuente-tu-css-temas)                  |
+| Recordar el avance entre visitas      | [Guía 4.6](https://tours.nexusdev.tech/guia.html#46-recordar-el-progreso)                               |
+| Una lista de primeros pasos           | [Guía 4.10](https://tours.nexusdev.tech/guia.html#410-checklist-de-primeros-pasos)                      |
+| Vue o React                           | [Guía 4.12](https://tours.nexusdev.tech/guia.html#412-vue-y-react)                                      |
+| Bootstrap, Tailwind y otros           | [Guía 4.16](https://tours.nexusdev.tech/guia.html#416-bootstrap-tailwind-y-otros-frameworks)            |
+| Ver todo funcionando                  | [Demo](https://tours.nexusdev.tech/demo.html) y [Pruebas](https://tours.nexusdev.tech/pruebas.html) |
+| Cada opción y método                  | [API](https://tours.nexusdev.tech/api/index.html)                                                       |
